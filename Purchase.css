@@ -1,0 +1,140 @@
+*
+{
+    cursor: url("./18564-coffee-beans.png") 8 8, auto;
+    margin: 0;
+}
+.welcome
+{
+    height: 30px;
+    width: 100%;
+    background-color: #F2F2EB;
+}
+.p1
+{
+    color: #A5621D;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 6px;
+    padding-left: 30px;
+}
+.p10
+{
+    color: #A5621D;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    padding: 6px;
+    padding-left: 580px;
+}
+.logo-img1
+{
+    width: 100px;
+    height: 100px;
+    margin-left: 80px;
+}
+.logo
+{
+    background-color: #c79666;
+    width: 100%;
+    height: 100px;
+}
+.ul1
+{
+    list-style: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-around;
+    width: 1000px;
+    position: absolute;
+    top: 70px;
+    left: 200px;
+    font-size: 15px;
+}
+.a1
+{
+    text-decoration: none;
+    color: #000;
+}
+.li1, .li2, .li3, .li4, .li5, .li6, .li7, .li8, .li9
+{
+    cursor: pointer;
+}
+.li1:hover, .li3:hover, .li4:hover, .li5:hover, .li6:hover, .li7:hover, .li8:hover, .li9:hover, .li2:hover
+{
+    color: #fff;
+    transition: 0.4s;
+}
+.parent1
+{
+    width: 500px;
+    height: 260px;
+    border: 2px solid rgb(199,150,102);
+    margin-left: 450px;
+    margin-top: 80px;
+    border-radius: 8px;
+}
+.p2
+{
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    font-weight: 200;
+    padding-left: 140px;
+    padding-top: 10px;
+    user-select: none;
+}
+.p3
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: rgb(59,39,29);
+    padding-left: 90px;
+    font-weight: bold;
+    user-select: none;
+}
+.inp1
+{
+    width: 400px;
+    height: 30px;
+    font-size: 20px;
+    margin: 15px;
+    margin-left: 40px;
+}
+.inp1:focus
+{
+    border: 1px solid #888c8c;
+    box-shadow: 0 0 5px rgb(33,113,188);
+    outline: none;
+}
+.p4
+{
+    padding-left: 40px;
+    padding-top: 10px;
+}
+body
+{
+    background-image: url("./ChatGPT\ Image\ Jun\ 2\,\ 2026\,\ 12_53_15\ PM.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.p5
+{
+    color: rgb(33,145,210);
+    text-decoration: underline;
+    cursor: pointer;
+    padding-top: 5px;
+    padding-left: 40px;
+}
+.p6
+{
+    color: rgb(33,145,210);
+    text-decoration: underline;
+    cursor: pointer;
+    padding-left: 40px;
+    padding-top: 5px;
+}

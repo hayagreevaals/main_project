@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Coffee Corner</title>
+    <link rel="stylesheet" href="./Cart.css">
+    <link rel="icon" href="./ChatGPT Image May 19, 2026, 01_32_48 PM.png">
+</head>
+<body>
+    <nav class="nav1">
+        <div class="welcome">
+            <p class="p1">WELCOME TO COFFEE CORNER</p>
+        </div>
+        <div class="logo">
+            <img src="./ChatGPT Image May 19, 2026, 01_32_48 PM.png" alt="" class="logo-img1">
+            <ul class="ul1">
+                <a href="./Home.html" class="a1"><li class="li1">HOME</li></a>
+                <a href="./About.html" class="a1"><li class="li2">ABOUT</li></a>
+                <a href="./Gallery.html" class="a1"><li class="li3">GALLERY</li></a>
+                <a href="./Sip.html" class="a1"><li class="li4">SHOP</li></a>
+                <a href="./Activities.html" class="a1"><li class="li5">OUR ACTIVITIES</li></a>
+                <a href="./Contact.html" class="a1"><li class="li7">CONTACT US</li></a>
+                <a href="./Login.html" class="a1"><li class="li8">LOG IN</li></a>
+                <a href="./Register.html" class="a1"><li class="li9">REGISTER</li></a>
+                <a href="" class="a1"><li class="li10" onclick="cart()">CART</li></a>
+
+            </ul>
+        </div>
+    </nav>
+    <div class="home-logo">
+    </div>
+
+    <div class="no">
+        <img src="./ChatGPT Image May 26, 2026, 11_39_22 AM.png" alt="" class="img-no">
+        <p class="p3">No Products in the Cart.</p>
+    </div>
+    <div class="button">
+        <a href="./Sip.html"><button class="shop">Shop Now</button></a>
+    </div><br>
+    <script>
+    function cart()
+{
+    event.preventDefault();
+    document.querySelector(".cart1").style.display="block";
+}
+</script>
+    </body>
+    </html>

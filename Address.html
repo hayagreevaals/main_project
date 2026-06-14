@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Your Order - Coffee Corner</title>
+    <link rel="stylesheet" href="./Address.css">
+    <link rel="icon" href="./ChatGPT Image May 19, 2026, 01_32_48 PM.png">
+</head>
+<body>
+    <nav class="nav1">
+        <div class="welcome">
+            <p class="p1">WELCOME TO COFFEE CORNER</p>
+        </div>
+        <div class="logo">
+            <img src="./ChatGPT Image May 19, 2026, 01_32_48 PM.png" alt="" class="logo-img1">
+            <ul class="ul1">
+                <a href="./Home.html" class="a1"><li class="li1">HOME</li></a>
+                <a href="./About.html" class="a1"><li class="li2">ABOUT</li></a>
+                <a href="./Gallery.html" class="a1"><li class="li3">GALLERY</li></a>
+                <a href="./Sip.html" class="a1"><li class="li4">SHOP</li></a>
+                <a href="./Activities.html" class="a1"><li class="li5">OUR ACTIVITIES</li></a>
+                <a href="./Contact.html" class="a1"><li class="li7">CONTACT US</li></a>
+                <a href="./Login.html" class="a1"><li class="li8">LOG IN</li></a>
+                <a href="./Register.html" class="a1"><li class="li9">REGISTER</li></a>
+                <a href="" class="a1"><li class="li9" onclick="cart()">CART</li></a>
+
+            </ul>
+        </div>
+    </nav>
+    <div class="parent1">
+        <p class="p2">Add Delivery Address</p>
+        <p class="p3">Enter Your Address to See Delivery Options.</p>
+        <input type="button" value="Add a New Delivery Address" class="inp1" onclick="address()">
+    </div>
+    <form action="./Delivery.html" onsubmit="saveData()">
+    <div class="parent2">
+        <p class="p4">Enter a New Delivery Address</p>
+        <p class="p2">Country/Region</p>
+        <select class="select1" required>
+    <option>India</option>
+    <option>United States</option>
+    <option>United Kingdom</option>
+    <option>Canada</option>
+    <option>Australia</option>
+    <option>Germany</option>
+    <option>France</option>
+    <option>Italy</option>
+    <option>Japan</option>
+    <option>China</option>
+    <option>South Korea</option>
+    <option>Singapore</option>
+    <option>Malaysia</option>
+    <option>Thailand</option>
+    <option>Indonesia</option>
+    <option>Sri Lanka</option>
+    <option>Nepal</option>
+    <option>Bangladesh</option>
+    <option>Pakistan</option>
+    <option>Afghanistan</option>
+    <option>Brazil</option>
+    <option>Mexico</option>
+    <option>Russia</option>
+    <option>South Africa</option>
+    <option>New Zealand</option>
+    <option>Saudi Arabia</option>
+    <option>UAE</option>
+    <option>Qatar</option>
+    <option>Kuwait</option>
+    <option>Oman</option>
+    <option>Turkey</option>
+    <option>Spain</option>
+    <option>Sweden</option>
+    <option>Norway</option>
+    <option>Finland</option>
+    <option>Denmark</option>
+    <option>Switzerland</option>
+    <option>Netherlands</option>
+    <option>Belgium</option>
+    <option>Poland</option>
+    <option>Ukraine</option>
+    <option>Argentina</option>
+    <option>Egypt</option>
+    <option>Nigeria</option>
+    <option>Kenya</option>
+    <option>Philippines</option>
+    <option>Vietnam</option>
+    <option>Myanmar</option>
+    <option>Cambodia</option>
+    <option>Laos</option>
+    <option>Bhutan</option>
+    <option>Maldives</option>
+        </select>
+        <p class="p2">Full  Name (First and Last Name)</p>
+        <input type="text" class="select1" required id="fullname">
+        <p class="error"></p>
+        <p class="p2">Mobile Number</p>
+        <input type="number" id="mobile" class="select1" maxlength="10"oninput="this.value=this.value.slice(0,10)" required>
+        <p class="error"></p>
+        <p class="p2">Pincode</p>
+        <input type="number" id="pincode" class="select1" placeholder="6 digit [0-9] PIN Code"maxlength="9"oninput="this.value=this.value.slice(0,9)" required>
+        <p class="error"></p>
+        <p class="p2">Flat, House no., Building, Company, Apartment</p>
+        <input type="text" id="flat" class="select1" required>
+        <p class="error"></p>
+        <p class="p2">Area, Street, Sector, Village</p>
+        <input type="text" id="area" class="select1" required>
+        <p class="error"></p>
+        <p class="p2">Landmark</p>
+        <input type="text" id="landmark" class="select1" placeholder="E.g. Near Apollo Hospital" required>
+        <p class="error"></p>
+        <p class="p2">Town/City</p>
+        <input type="text" id="city" class="select1" required>
+        <p class="error"></p>
+        <p class="p2">State</p>
+        <select class="select1" id="state" required>
+        <p class="error"></p>
+    <option>Select State</option>
+    <option>Andhra Pradesh</option>
+    <option>Arunachal Pradesh</option>
+    <option>Assam</option>
+    <option>Bihar</option>
+    <option>Chhattisgarh</option>
+    <option>Goa</option>
+    <option>Gujarat</option>
+    <option>Haryana</option>
+    <option>Himachal Pradesh</option>
+    <option>Jharkhand</option>
+    <option>Karnataka</option>
+    <option>Kerala</option>
+    <option>Madhya Pradesh</option>
+    <option>Maharashtra</option>
+    <option>Manipur</option>
+    <option>Meghalaya</option>
+    <option>Mizoram</option>
+    <option>Nagaland</option>
+    <option>Odisha</option>
+    <option>Punjab</option>
+    <option>Rajasthan</option>
+    <option>Sikkim</option>
+    <option>Tamil Nadu</option>
+    <option>Telangana</option>
+    <option>Tripura</option>
+    <option>Uttar Pradesh</option>
+    <option>Uttarakhand</option>
+    <option>West Bengal</option>
+    <option>Andaman and Nicobar Islands</option>
+    <option>Chandigarh</option>
+    <option>Dadra and Nagar Haveli and Daman and Diu</option>
+    <option>Delhi</option>
+    <option>Jammu and Kashmir</option>
+    <option>Ladakh</option>
+    <option>Lakshadweep</option>
+    <option>Puducherry</option>
+        </select>
+        <a href=""><input type="submit" value="Use This Address" class="inp3"></a></form>
+    </div><br>
+    <div class="parent3">
+
+    </div>
+    <script>
+        function address()
+        {
+            document.querySelector(".parent1").style.display="none";
+            document.querySelector(".parent2").style.display="block";
+        }
+        function saveData() 
+        { localStorage.setItem("fullname", document.getElementById("fullname").value); localStorage.setItem("mobile", document.getElementById("mobile").value); localStorage.setItem("pincode", document.getElementById("pincode").value); localStorage.setItem("flat", document.getElementById("flat").value); localStorage.setItem("area", document.getElementById("area").value); localStorage.setItem("landmark", document.getElementById("landmark").value); localStorage.setItem("city", document.getElementById("city").value); localStorage.setItem("state", document.getElementById("state").value); }
+    </script>
+    </body>
+    </html>

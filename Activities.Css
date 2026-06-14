@@ -1,0 +1,469 @@
+*
+{
+    cursor: url("./18564-coffee-beans.png") 8 8, auto;
+    margin: 0;
+}
+.welcome
+{
+    height: 30px;
+    width: 100%;
+    background-color: #F2F2EB;
+}
+.p1
+{
+    color: rgb(246,204,4);
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    padding: 6px;
+    padding-left: 580px;
+}
+.p3
+{
+    color: rgb(165,98,29);
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 17px;
+    padding: 6px;
+    padding-left: 20px;
+}
+.logo-img1
+{
+    width: 100px;
+    height: 100px;
+    margin-left: 80px;
+}
+.logo
+{
+    background-color: #c79666;
+    width: 100%;
+    height: 100px;
+}
+.ul1
+{
+    list-style: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-around;
+    width: 1000px;
+    position: absolute;
+    top: 70px;
+    left: 250px;
+    font-size: 15px;
+}
+.a1
+{
+    text-decoration: none;
+    color: #000;
+}
+.li1, .li2, .li3, .li4, .li5, .li6, .li7, .li8, .li9
+{
+    cursor: pointer;
+    font-weight: 750;
+}
+.li1:hover, .li3:hover, .li4:hover, .li2:hover, .li6:hover, .li7:hover, .li8:hover, .li9:hover
+{
+    color: #fff;
+    transition: 0.4s;
+}
+.li5
+{
+    color: #fff;
+}
+.home-img
+{
+    width: 100%;
+}
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+.p2
+{
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 36px;
+    font-weight: 1000;
+    user-select: none; /* Regular weight typical for this display font */
+    color: #4a2c11; /* Dark chocolate brown */
+    text-align: center;
+    font-size: 30px;
+    padding-left: 1px;
+}
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        .ad-container {
+            background-color: #3e2723; /* Dark chocolate background matching the logo */
+            color: #fcf9f5;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+            border: 2px solid #8d6e63;
+        }
+
+        .ad-content {
+            flex: 1;
+            padding-right: 20px;
+        }
+
+        .ad-tagline {
+            color: #d7ccc8;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        .ad-title {
+            font-size: 2rem;
+            color: #fff;
+            margin-bottom: 12px;
+        }
+
+        .ad-description {
+            font-size: 1rem;
+            color: #bcaaa4;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .ad-button {
+            background-color: #8d6e63;
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 24px;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background-color 0.2s;
+            display: inline-block;
+        }
+
+        .ad-button:hover {
+            background-color: #5d4037;
+        }
+
+        .ad-logo-wrapper {
+            width: 150px;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .ad-logo {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 16px;
+        }
+
+        /* Responsive configuration for mobile layouts */
+        @media (max-width: 600px) {
+            .ad-container {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 20px;
+            }
+            .ad-content {
+                padding-right: 0;
+                margin-top: 20px;
+            }
+            .ad-logo-wrapper {
+                width: 120px;
+                height: 120px;
+            }
+        }
+.p2
+{
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 40px;
+    font-weight: 1000;
+    position: absolute;
+    padding-left: 420px;
+    padding-top: 570px;
+    top: 250px;
+    color: #4a2c11;
+}
+.home-logo
+{
+    background-image: url("./Brown\ Illustrated\ Coffee\ Presentation\ \(5\).png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    width: 100%;
+    height: 650px;
+}
+.footer
+{
+    width: 100%;
+    background-color: #c49161;
+    padding: 50px 80px;
+}
+
+/* MAIN CONTAINER */
+
+.footer-container
+{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.footer-logo
+{
+    width: 140px;
+    height: 130px;
+    margin-bottom: 20px;
+}
+.logo
+{
+    background-color: #c79666;
+    width: 100%;
+    height: 100px;
+}
+
+/* EACH BOX */
+
+.footer-box
+{
+    width: 23%;
+}
+
+/* LOGO */
+/* PARAGRAPH */
+
+.footer-text
+{
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 18px;
+    line-height: 1.9;
+    font-weight: 600;
+    color: black;
+}
+
+/* TITLE */
+
+.footer-title
+{
+    font-size: 28px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
+
+/* CONTACT */
+
+.contact-item
+{
+    margin-bottom: 25px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 18px;
+    line-height: 1.8;
+    font-weight: 600;
+}
+
+.contact-item i
+{
+    color: white;
+    font-size: 28px;
+    margin-right: 15px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+}
+
+/* OUTLETS */
+
+.outlet-list
+{
+    padding-left: 20px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+}
+
+.outlet-list li
+{
+    margin-bottom: 18px;
+    font-size: 18px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-weight: 600;
+}
+
+/* INSTAGRAM IMAGES */
+
+.insta-images
+{
+    display: grid;
+    grid-template-columns: repeat(3,90px);
+    gap: 10px;
+}
+
+.insta-images img
+{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+/* TRACK ORDER */
+
+.track
+{
+    margin-top: 30px;
+}
+
+.track h2
+{
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+}
+
+.track button
+{
+    width: 130px;
+    height: 45px;
+    border: none;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    border-radius: 30px;
+    background-color: #6a3d1d;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.track button:hover
+{
+    background-color: #fff;
+    color: #6a3d1d;
+    transition: 0.4s;
+}
+
+/* SOCIAL ICONS */
+
+.social-icons
+{
+    margin-top: 45px;
+}
+
+.social-icons i
+{
+    width: 45px;
+    height: 45px;
+    background-color: #1f2937;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 45px;
+    font-size: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* BOTTOM FOOTER */
+
+.bottom-footer
+{
+    border-top: 1px solid rgba(255,255,255,0.4);
+    margin-top: 50px;
+    padding-top: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.bottom-footer span
+{
+    color: white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1200px)
+{
+    .footer-box
+    {
+        width: 48%;
+        margin-bottom: 40px;
+    }
+}
+
+@media(max-width:700px)
+{
+    .footer-box
+    {
+        width: 100%;
+    }
+
+    .bottom-footer
+    {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+/* BOTTOM TO TOP ANIMATION */
+
+body
+{
+    animation: bottomToTop 1.2s ease;
+}
+
+@keyframes bottomToTop
+{
+    from
+    {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+
+    to
+    {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.cart1
+{
+    border: 2px solid grey;
+    width: 240px;
+    background-color: #000;
+    border-radius: 8px;
+    margin-left: 700px;
+    display: none;
+    position: absolute;
+    top: 150px;
+    height: 50px;
+}
+body
+{
+    background-image: url("./ChatGPT\ Image\ Jun\ 2\,\ 2026\,\ 12_53_15\ PM.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.a2
+{
+    text-decoration: none;
+    cursor: pointer;
+    color: #000;
+}
+.p200
+{
+    color: #fff;
+    padding-left: 10px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 14px;
+}

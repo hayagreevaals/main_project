@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Details - Coffee Corner</title>
+    <link rel="stylesheet" href="./Delivery.css">
+</head>
+<body>
+
+    <div class="parent1">
+
+        <p class="p1">Coffee Corner</p>
+
+        <div class="box1">
+            <p class="p2">✓ Address</p>
+
+            <p class="p3" id="name"></p>
+
+            <p class="p4">
+                <span id="flat"></span>,
+                <span id="area"></span>,
+                <span id="landmark"></span>,
+                <span id="city"></span>,
+                <span id="state"></span> -
+                <span id="pincode"></span>
+            </p>
+
+            <p class="p5">
+                Mobile Number :
+                <span id="mobile"></span>
+            </p>
+        </div>
+
+        <div class="box2">
+
+            <p class="p6">Order Summary</p>
+
+            <div class="product">
+                <img src="./ChatGPT Image May 19, 2026, 01_32_48 PM.png" class="img1">
+
+                <div>
+                    <p class="p7">White Pepper Corns</p>
+                    <p class="p8">Quantity : 1</p>
+                    <p class="p9">₹600</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="price">
+                <p>Total Amount</p>
+                <p>₹600</p>
+            </div>
+
+            <button class="btn1" onclick="window.location.href='./Payment.html'">
+                Continue To Payment
+            </button>
+
+        </div>
+
+    </div>
+
+<script>
+
+document.getElementById("name").innerHTML =
+localStorage.getItem("fullname");
+
+document.getElementById("mobile").innerHTML =
+localStorage.getItem("mobile");
+
+document.getElementById("pincode").innerHTML =
+localStorage.getItem("pincode");
+
+document.getElementById("flat").innerHTML =
+localStorage.getItem("flat");
+
+document.getElementById("area").innerHTML =
+localStorage.getItem("area");
+
+document.getElementById("landmark").innerHTML =
+localStorage.getItem("landmark");
+
+document.getElementById("city").innerHTML =
+localStorage.getItem("city");
+
+document.getElementById("state").innerHTML =
+localStorage.getItem("state");
+
+</script>
+
+</body>
+</html>
+```

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cart</title>
+
+<style>
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body
+{
+    background-color: #f5f0ea;
+}
+
+/* CART */
+
+.cart
+{
+    width: 500px;
+    min-height: 300px;
+    border: 1px solid #ccc;
+    margin: 100px auto;
+    border-radius: 10px;
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.cart h1
+{
+    color: #6b4226;
+    margin-bottom: 20px;
+}
+
+.cart p
+{
+    font-size: 22px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="cart">
+
+<h1>Your Cart</h1>
+
+<p id="product"></p>
+
+<p id="price"></p>
+
+</div>
+
+<script>
+
+// GET DATA
+
+let product = localStorage.getItem("product");
+let price = localStorage.getItem("price");
+
+// CHECK
+
+if(product != null)
+{
+    document.getElementById("product").innerHTML =
+    product;
+
+    document.getElementById("price").innerHTML =
+    price;
+}
+
+else
+{
+    document.getElementById("product").innerHTML =
+    "No Products in the Cart.";
+}
+
+</script>
+
+</body>
+</html>

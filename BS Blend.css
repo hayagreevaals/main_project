@@ -1,0 +1,567 @@
+*
+{
+    cursor: url("./18564-coffee-beans.png") 8 8, auto;
+    margin: 0;
+}
+.welcome
+{
+    height: 30px;
+    width: 100%;
+    background-color: #F2F2EB;
+}
+.button2
+{
+    width: 240px;
+    height: 50px;
+    border-radius: 5px;
+    margin-left: -195px;
+    border: 1px solid;
+    color: #fff;
+    background-color: rgb(177,138,105); 
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 12px;
+    font-weight: 1000;
+    position: relative;
+    top: 150px;
+    cursor: pointer;
+}
+.button2:hover
+{
+    background-color: #fff;
+    transition: 0.4s;
+    color: rgb(177, 138, 105);
+}
+.p1
+{
+    color: #A5621D;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 6px;
+    padding-left: 30px;
+}
+.logo-img1
+{
+    width: 100px;
+    height: 100px;
+    margin-left: 80px;
+}
+.logo
+{
+    background-color: #c79666;
+    width: 100%;
+    height: 100px;
+}
+.ul1
+{
+    list-style: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-around;
+    width: 1000px;
+    position: absolute;
+    top: 70px;
+    left: 200px;
+    font-size: 15px;
+}
+.a1
+{
+    text-decoration: none;
+    color: #000;
+}
+.li1, .li2, .li3, .li4, .li5, .li6, .li7, .li8, .li9
+{
+    cursor: pointer;
+}
+.li1:hover, .li3:hover, .li4:hover, .li5:hover, .li6:hover, .li7:hover, .li8:hover, .li9:hover, .li2:hover
+{
+    color: #fff;
+    transition: 0.4s;
+}
+.home-img
+{
+    width: 100%;
+}
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+.p2
+{
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 36px;
+    font-weight: 1000;
+    user-select: none; /* Regular weight typical for this display font */
+    color: #4a2c11; /* Dark chocolate brown */
+    text-align: center;
+    font-size: 30px;
+    padding-left: 1px;
+}
+
+.p2
+{
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 70px;
+    font-weight: 1000;
+    position: absolute;
+    padding-left: 100px;
+    top: 250px;
+    color: #fff;
+}
+.home-logo
+{
+    background-image: url("./Brown\ Illustrated\ Coffee\ Presentation\ \(12\).png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    width: 100%;
+    height: 650px;
+}
+.product
+{
+    width: 500px;
+    margin-top: 30px;
+    margin-left: 50px;
+    border-radius: 8px;
+}
+.p3
+{
+    color: rgb(76,44,3);
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 35px;
+    font-weight: 1000;
+    padding-left: 600px;
+    margin-top: -500px;
+}
+.p4
+{
+    color: rgb(76,44,3);
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 28px;
+    user-select: none;
+    font-weight: 1000;
+    padding-left: 600px;
+    margin-top: 30px;
+}
+.inp1
+{
+    width: 50px;
+    padding-left: 5px;
+    font-size: 22px;
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid grey;
+    margin-left: 600px;
+    margin-top: 20px;
+}
+.button1
+{
+    width: 120px;
+    height: 40px;
+    border-radius: 5px;
+    margin-left: 10px;
+    border: 1px solid;
+    color: #fff;
+    background-color: rgb(177,138,105); 
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 12px;
+    font-weight: 1000;
+    cursor: pointer;
+}
+.added
+{
+    width: 140px;
+    height: 40px;
+    border-radius: 5px;
+    margin-left: 670px;
+    border: 1px solid;
+    color: rgb(177,138,105);
+    background-color: #fff;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 12px;
+    font-weight: 1000;
+    margin-top: -40px;
+    display: none;
+}
+.button1:hover
+{
+    background-color: #fff;
+    color: rgb(177, 138, 105);
+}
+.p5
+{
+    margin-left: 600px;
+    margin-top: 20px;
+    user-select: none;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 28px;
+    font-weight: 1000;
+}
+.descriptionandreviews
+{
+    width: 800px;
+    border: 1px solid grey;
+    box-shadow: 0px 0px 20px #000;
+    height: 1030px;
+    position: relative;
+    left: 350px;
+    border-radius: 8px;
+    background-color: rgb(177,138,105);
+}
+
+.description
+{
+    border: 1px solid grey;
+    width: 150px;
+    background-color: rgb(177,138,105);
+    height: 50px;
+    position: relative;
+    box-shadow: 0px 0px 20px #000;
+    top: 28px;
+    left: 552px;
+    border-radius: 5px;
+}
+.parent10
+{
+    margin-left: 180px;
+    margin-top: 250px;
+}
+.p10
+{
+    padding-left: 30px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 17px;
+    cursor: pointer;
+    font-weight: 1000;
+    padding-top: 10px;
+}
+.reviews
+{
+    border: 1px solid grey;
+    width: 150px;
+    background-color: rgb(253,227,204);
+    box-shadow: 0px 0px 20px #000;
+    border-radius: 5px;
+    height: 50px;
+    margin-top: -23px;
+    margin-left: 400px;
+}
+.descriptionandreviews p
+{
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 17px;
+    margin-top: 18px;
+    margin-left: 30px;
+    font-weight: 1000;
+    user-select: none;
+}
+
+.descriptionandreviews ul
+{
+    margin-left: 30px;
+    user-select: none;
+    margin-top: 20px;
+}
+
+.descriptionandreviews li
+{
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 18px;
+    line-height: 2;
+    font-weight: 1000;
+}
+.reviews1
+{
+    width: 800px;
+    border: 1px solid grey;
+    box-shadow: 0px 0px 20px #000;
+    height: 160px;
+    position: relative;
+    left: 350px;
+    display: none;
+    border-radius: 8px;
+    background-color: rgb(177,138,105);
+}
+.p20
+{
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 18px;
+    font-weight: 1000;
+    padding: 20px;
+}
+.footer
+{
+    width: 89%;
+    background-color: #c49161;
+    padding: 50px 80px;
+}
+
+/* MAIN CONTAINER */
+
+.footer-container
+{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* EACH BOX */
+
+.footer-box
+{
+    width: 23%;
+}
+
+/* LOGO */
+
+.logo
+{
+    width: 140px;
+    height: 130px;
+    margin-bottom: 20px;
+}
+
+/* PARAGRAPH */
+
+.footer-text
+{
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 18px;
+    line-height: 1.9;
+    font-weight: 600;
+    color: black;
+}
+
+/* TITLE */
+
+.footer-title
+{
+    font-size: 28px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
+
+/* CONTACT */
+
+.contact-item
+{
+    margin-bottom: 25px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-size: 18px;
+    line-height: 1.8;
+    font-weight: 600;
+}
+
+.contact-item i
+{
+    color: white;
+    font-size: 28px;
+    margin-right: 15px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+}
+
+/* OUTLETS */
+
+.outlet-list
+{
+    padding-left: 20px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+}
+
+.outlet-list li
+{
+    margin-bottom: 18px;
+    font-size: 18px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    font-weight: 600;
+}
+
+/* INSTAGRAM IMAGES */
+
+.insta-images
+{
+    display: grid;
+    grid-template-columns: repeat(3,90px);
+    gap: 10px;
+}
+
+.insta-images img
+{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+/* TRACK ORDER */
+
+.track
+{
+    margin-top: 30px;
+}
+
+.track h2
+{
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+}
+
+.track button
+{
+    width: 130px;
+    height: 45px;
+    border: none;
+    font-family: 'Fredoka One', 'Coquette', cursive, sans-serif;
+    border-radius: 30px;
+    background-color: #6a3d1d;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.track button:hover
+{
+    background-color: #fff;
+    color: #6a3d1d;
+    transition: 0.4s;
+}
+
+/* SOCIAL ICONS */
+
+.social-icons
+{
+    margin-top: 45px;
+}
+
+.social-icons i
+{
+    width: 45px;
+    height: 45px;
+    background-color: #1f2937;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 45px;
+    font-size: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* BOTTOM FOOTER */
+
+.bottom-footer
+{
+    border-top: 1px solid rgba(255,255,255,0.4);
+    margin-top: 50px;
+    padding-top: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.bottom-footer span
+{
+    color: white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1200px)
+{
+    .footer-box
+    {
+        width: 48%;
+        margin-bottom: 40px;
+    }
+}
+
+@media(max-width:700px)
+{
+    .footer-box
+    {
+        width: 100%;
+    }
+
+    .bottom-footer
+    {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+/* BOTTOM TO TOP ANIMATION */
+
+body
+{
+    animation: bottomToTop 1.2s ease;
+}
+
+@keyframes bottomToTop
+{
+    from
+    {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+
+    to
+    {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.footer-logo
+{
+    width: 140px;
+    height: 130px;
+    margin-bottom: 20px;
+}
+.logo
+{
+    background-color: #c79666;
+    width: 100%;
+    height: 100px;
+
+    display: flex;
+    align-items: center;
+}
+
+.ul1
+{
+    list-style: none;
+    font-family: Arial, sans-serif;
+    font-weight: 600;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    margin-left: 120px;
+
+    font-size: 15px;
+}
+.a3
+{
+    text-decoration: none;
+    color: #000;
+    cursor: pointer;
+}
+body
+{
+    background-image: url("./ChatGPT\ Image\ Jun\ 2\,\ 2026\,\ 12_53_15\ PM.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.logo-img1
+{
+    width: 100px;
+    height: 100px;
+    margin-left: 40px;
+}

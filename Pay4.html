@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Method - Coffee Corner</title>
+    <link rel="stylesheet" href="./Pay4.css">
+    <link rel="icon" href="./ChatGPT Image May 19, 2026, 01_32_48 PM.png">
+</head>
+<body>
+    <nav class="nav1">
+        <div class="welcome">
+            <p class="p1">WELCOME TO COFFEE CORNER</p>
+        </div>
+        <div class="logo">
+            <img src="./ChatGPT Image May 19, 2026, 01_32_48 PM.png" alt="" class="logo-img1">
+            <ul class="ul1">
+                <a href="./Home.html" class="a1"><li class="li1">HOME</li></a>
+                <a href="./About.html" class="a1"><li class="li2">ABOUT</li></a>
+                <a href="./Gallery.html" class="a1"><li class="li3">GALLERY</li></a>
+                <a href="./Sip.html" class="a1"><li class="li4">SHOP</li></a>
+                <a href="./Activities.html" class="a1"><li class="li5">OUR ACTIVITIES</li></a>
+                <a href="./Contact.html" class="a1"><li class="li7">CONTACT US</li></a>
+                <a href="./Login.html" class="a1"><li class="li8">LOG IN</li></a>
+                <a href="./Register.html" class="a1"><li class="li9">REGISTER</li></a>
+                <a href="" class="a1"><li class="li9" onclick="cart()">CART</li></a>
+
+            </ul>
+        </div>
+    </nav>
+    <form action="./Received.html">
+    <div class="parent2">
+        <p class="p11">Payment Method</p>
+        <hr><br>
+        <div class="child1">
+        <label>EMI</label><br>
+        <img src="./Emi.jpg" alt="" class="net"><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+        <p class="p21">Select EMI Plan</p>
+        </div>
+        <div class="child2" onclick="child2()">
+            <p class="p25">3 Months</p>
+            <p class="p26">No Cost EMI</p>
+        </div>
+        <div class="child3" onclick="child3()">
+            <p class="p25">6 Months</p>
+            <p class="p26">No Cost EMI</p>
+        </div>
+        <div class="child4" onclick="child4()">
+            <p class="p25">9 Months</p>
+            <p class="p26">No Cost EMI</p>
+        </div>
+        <div class="child5" onclick="child5()">
+            <p class="p25">12 Months</p>
+            <p class="p26">No Cost EMI</p>
+        </div>
+    <button class="button1">Proceed to Pay ₹600</button>
+    </div><br>
+    <script>
+        function child2()
+        {
+            document.querySelector(".child2").style.border="2px darkblue solid";
+            document.querySelector(".child3").style.border="2px lightgrey solid";
+            document.querySelector(".child4").style.border="2px lightgrey solid";
+            document.querySelector(".child5").style.border="2px lightgrey solid";
+        }
+        function child3()
+        {
+            document.querySelector(".child2").style.border="2px lightgrey solid";
+            document.querySelector(".child3").style.border="2px darkblue solid";
+            document.querySelector(".child4").style.border="2px lightgrey solid";
+            document.querySelector(".child5").style.border="2px lightgrey solid";
+        }
+        function child4()
+        {
+            document.querySelector(".child2").style.border="2px lightgrey solid";
+            document.querySelector(".child3").style.border="2px lightgrey solid";
+            document.querySelector(".child4").style.border="2px darkblue solid";
+            document.querySelector(".child5").style.border="2px lightgrey solid";
+        }
+        function child5()
+        {
+            document.querySelector(".child2").style.border="2px lightgrey solid";
+            document.querySelector(".child3").style.border="2px lightgrey solid";
+            document.querySelector(".child4").style.border="2px lightgrey solid";
+            document.querySelector(".child5").style.border="2px darkblue solid";
+        }
+    </script>
+    </body>
+    </html>

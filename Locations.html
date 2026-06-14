@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Branches - Coffee Corner</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fcf9f5; /* Light cream background */
+            color: #3e2723;
+            padding: 40px 20px;
+        }
+
+        .header-section {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 40px auto;
+        }
+
+        .header-section h1 {
+            font-size: 2.5rem;
+            color: #3e2723;
+            margin-bottom: 10px;
+        }
+
+        .header-section p {
+            color: #6d4c41;
+            font-size: 1.1rem;
+        }
+
+        /* Container for the branch cards */
+        .branches-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            justify-content: center;
+        }
+
+        /* Individual Branch Card */
+        .branch-card {
+            background-color: #ffffff;
+            border: 1px solid #d7ccc8;
+            border-radius: 8px;
+            padding: 24px;
+            width: calc(33.333% - 14px); /* Three columns layout */
+            min-width: 280px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .branch-name {
+            font-size: 1.3rem;
+            color: #3e2723;
+            margin-bottom: 8px;
+        }
+
+        .branch-details {
+            color: #5d4037;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .map-btn {
+            background-color: #8d6e63;
+            color: #ffffff;
+            text-decoration: none;
+            text-align: center;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background-color 0.2s;
+        }
+
+        .map-btn:hover {
+            background-color: #5d4037;
+        }
+        body
+{
+    background-image: url("./ChatGPT\ Image\ Jun\ 2\,\ 2026\,\ 12_53_15\ PM.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 40px;
+            color: #8d6e63;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive styling for smaller devices */
+        @media (max-width: 768px) {
+            .branch-card {
+                width: calc(50% - 10px); /* Two columns layout */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .branch-card {
+                width: 100%; /* Single column layout */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-section">
+        <h1>Our Branches</h1>
+        <p>Visit any of our active locations to enjoy your perfect brew.</p>
+    </div>
+
+    <div class="branches-grid">
+
+        <div class="branch-card">
+            <div>
+                <h3 class="branch-name">Yercaud Foothills</h3>
+                <p class="branch-details">
+                    12 Main Road, Foothills Area<br>
+                    <strong>Hours:</strong> 7:00 AM - 10:00 PM
+                </p>
+            </div>
+            <a href="https://maps.google.com" target="_blank" class="map-btn">Get Directions</a>
+        </div>
+
+        <div class="branch-card">
+            <div>
+                <h3 class="branch-name">Salem Junction</h3>
+                <p class="branch-details">
+                    45 Railway Station Road, Salem<br>
+                    <strong>Hours:</strong> 6:00 AM - 11:00 PM
+                </p>
+            </div>
+            <a href="https://maps.google.com" target="_blank" class="map-btn">Get Directions</a>
+        </div>
+
+        <div class="branch-card">
+            <div>
+                <h3 class="branch-name">Anna Nagar Cafe</h3>
+                <p class="branch-details">
+                    786 2nd Avenue, Chennai<br>
+                    <strong>Hours:</strong> 8:00 AM - 10:00 PM
+                </p>
+            </div>
+            <a href="https://maps.google.com" target="_blank" class="map-btn">Get Directions</a>
+        </div>
+
+    </div>
+
+    <a href="./Activities.html" class="back-link">← Back to Main Page</a>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Coffee Corner</title>
+    <link rel="stylesheet" href="./Received.css">
+    <link rel="icon" href="./ChatGPT Image May 19, 2026, 01_32_48 PM.png">
+</head>
+<body>
+    <nav class="nav1">
+        <div class="welcome">
+            <p class="p1">WELCOME TO COFFEE CORNER</p>
+        </div>
+        
+        <div class="navbar">
+            <img src="./ChatGPT Image May 19, 2026, 01_32_48 PM.png" alt="" class="logo-img">
+            <ul class="ul1">
+                <a href="./Home.html" class="a1"><li class="li1">HOME</li></a>
+                <a href="./About.html" class="a1"><li class="li2">ABOUT</li></a>
+                <a href="./Gallery.html" class="a1"><li class="li3">GALLERY</li></a>
+                <a href="./Sip.html" class="a1"><li class="li4">SHOP</li></a>
+                <a href="./Activities.html" class="a1"><li class="li5">OUR ACTIVITIES</li></a>
+                <a href="./Contact.html" class="a1"><li class="li7">CONTACT US</li></a>
+                <a href="./Login.html" class="a1"><li class="li8">LOG IN</li></a>
+                <a href="./Register.html" class="a1"><li class="li9">REGISTER</li></a>
+                <a href="" class="a1"><li class="li9" onclick="cart()">CART</li></a>
+            </ul>
+        </div>
+    </nav>
+    <div class="progress">
+        <p class="p5">Processing Payment...</p>
+    </div>
+    <div class="success-box">
+      <img src="./ChatGPT Image Jun 14, 2026, 04_14_59 PM.png" alt="" class="tick">
+      <p class="p10">Order Placed</p>
+      <p class="p11">🎉 Order Confirmed Successfully! <br>
+    Thank you for choosing Coffee Corner ☕<br>
+Your Order has been Received and is now Being Prepared with Care.</p>
+        <p class="p12">🕒 Estimated Delivery Time <br>
+        2 – 4 Business Days</p>
+        <p class="p12">📞 Need Help? <br>
+        Contact Coffee Corner Support Anytime</p>
+    </div>
+    <script>
+        setTimeout(() =>
+{
+    document.querySelector(".progress").style.display = "none";
+    document.querySelector(".success-box").style.marginLeft = "580px";
+    document.querySelector(".success-box").style.marginTop = "200px";
+    document.querySelector(".success-box").style.display = "block";
+    document.querySelector(".success-box").style.fontSize = "40px";
+    document.querySelector(".success-box").style.fontWeight = "600";
+    document.querySelector(".success-box").style.color = "rgb(199,150,102)";
+    document.querySelector(".success-box").style.fontFamily = "'Plus Jakarta Sans', 'Inter', 'Helvetica Neue', Arial, sans-serif";
+
+}, 4000);
+    </script>
+    </body>
+    </html>

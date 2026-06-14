@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Your Order - Coffee Corner</title>
+    <link rel="stylesheet" href="./Track.css">
+    <link rel="icon" href="./ChatGPT Image May 19, 2026, 01_32_48 PM.png">
+</head>
+<body>
+    <nav class="nav1">
+        <img src="./ChatGPT Image May 19, 2026, 01_32_48 PM.png" alt="" class="nav-logo">
+    </nav>
+    <form>
+    <div class="parent1">
+        <img src="./track_icon.png" alt="" class="track">
+        <span class="span1">Track Status Of Your Shipment</span>
+        <hr class="hr1">
+        <p class="p1">Search By:</p>
+        <input type="radio" class="inp1" checked name="size" onclick="inp1()"><label>Order ID</label>
+        <input type="radio" class="inp2" name="size" onclick="inp2()"><label>AWD</label>
+        <input type="text" class="inp3" placeholder="Enter Order ID to Search" required>
+        <input type="text" class="inp10" placeholder="Enter AWD Number to Search" required><br>
+        <button class="button1">Submit</button>
+    </div>
+    </form>
+    <div class="call">
+        <p class="p2">Email us at: sales@coffeecorner.com  |  Call Us at: 6374923898  |  Privacy Policy</p>
+    </div>
+    <script>
+        function inp1()
+        {
+            document.querySelector(".inp3").style.display="block";
+            document.querySelector(".inp3").style.left="30px";
+            document.querySelector(".inp3").style.position="relative";
+            document.querySelector(".inp10").style.display="none";
+        }
+        function inp2()
+        {
+            document.querySelector(".inp10").style.display="block";
+            document.querySelector(".inp3").style.display="none";
+        }
+    </script>
+</body>
+</html>
